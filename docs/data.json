@@ -1,12 +1,27 @@
 {
-  "last_refresh": "2026-12-01T07:30:33.138224",
+  "last_refresh": "2026-12-02T07:30:35.679657",
   "balance": {
-    "net_liq": 2117.196,
-    "net_liquidating_value": 2117.196,
-    "equity_buying_power": 79.426
+    "net_liq": 2083.651,
+    "net_liquidating_value": 2083.651,
+    "equity_buying_power": 75.245
   },
   "ytd_deposits": 4028.0,
   "positions": [
+    {
+      "symbol": "BULL",
+      "underlying_symbol": "BULL",
+      "type": "EQUITY",
+      "quantity": 131,
+      "direction": "Long",
+      "avg_open_price": 5.75621603,
+      "current_price": 4.425,
+      "p_l": -174.38929993000002,
+      "p_l_percent": -23.126582168946154,
+      "cost_basis": 754.0642999300001,
+      "multiplier": 1.0,
+      "total_value": 579.675,
+      "pct_portfolio": 27.82
+    },
     {
       "symbol": "JOBY  270115C00006000",
       "underlying_symbol": "JOBY",
@@ -20,7 +35,7 @@
       "cost_basis": 14.000000000000002,
       "multiplier": 100.0,
       "total_value": 12.0,
-      "pct_portfolio": 0.57
+      "pct_portfolio": 0.58
     },
     {
       "symbol": "NBIS",
@@ -29,28 +44,13 @@
       "quantity": 2,
       "direction": "Long",
       "avg_open_price": 138.625,
-      "current_price": 98.43,
-      "p_l": -80.38999999999999,
-      "p_l_percent": -28.99549143372407,
+      "current_price": 100.195,
+      "p_l": -76.86000000000001,
+      "p_l_percent": -27.722272317403068,
       "cost_basis": 277.25,
       "multiplier": 1.0,
-      "total_value": 196.86,
-      "pct_portfolio": 9.3
-    },
-    {
-      "symbol": "BULL",
-      "underlying_symbol": "BULL",
-      "type": "EQUITY",
-      "quantity": 130,
-      "direction": "Long",
-      "avg_open_price": 5.76703308,
-      "current_price": 4.25,
-      "p_l": -197.2143004,
-      "p_l_percent": -26.305260589904577,
-      "cost_basis": 749.7143004,
-      "multiplier": 1.0,
-      "total_value": 552.5,
-      "pct_portfolio": 26.1
+      "total_value": 200.39,
+      "pct_portfolio": 9.62
     },
     {
       "symbol": "RR    270319C00003000",
@@ -65,7 +65,7 @@
       "cost_basis": 24.0,
       "multiplier": 100.0,
       "total_value": 2.0,
-      "pct_portfolio": 0.09
+      "pct_portfolio": 0.1
     },
     {
       "symbol": "GLXY",
@@ -74,13 +74,13 @@
       "quantity": 58,
       "direction": "Long",
       "avg_open_price": 13.90423276,
-      "current_price": 12.75,
-      "p_l": -66.94550007999996,
-      "p_l_percent": -8.301304932987899,
+      "current_price": 12.885,
+      "p_l": -59.115500079999975,
+      "p_l_percent": -7.33037757345483,
       "cost_basis": 806.44550008,
       "multiplier": 1.0,
-      "total_value": 739.5,
-      "pct_portfolio": 34.93
+      "total_value": 747.33,
+      "pct_portfolio": 35.87
     },
     {
       "symbol": "BTG",
@@ -89,16 +89,46 @@
       "quantity": 110,
       "direction": "Long",
       "avg_open_price": 4.42215091,
-      "current_price": 4.895,
-      "p_l": 52.013399899999946,
-      "p_l_percent": 10.692739791641337,
+      "current_price": 4.725,
+      "p_l": 33.31339989999996,
+      "p_l_percent": 6.848456693668095,
       "cost_basis": 486.4366001,
       "multiplier": 1.0,
-      "total_value": 538.4499999999999,
-      "pct_portfolio": 25.43
+      "total_value": 519.75,
+      "pct_portfolio": 24.94
     }
   ],
   "transactions": [
+    {
+      "id": 495845089,
+      "date": "2026-12-01 22:00",
+      "type": "Money Movement",
+      "sub_type": "Dividend",
+      "description": "EQT CORPORATION",
+      "symbol": "EQT",
+      "action": "",
+      "quantity": 0,
+      "price": 0,
+      "value": 0.17,
+      "net_value": 0.17,
+      "commission": 0,
+      "fees": 0.0
+    },
+    {
+      "id": 495572911,
+      "date": "2026-12-01 15:06",
+      "type": "Trade",
+      "sub_type": "Buy to Open",
+      "description": "Bought 1 BULL @ 4.35",
+      "symbol": "BULL",
+      "action": "Buy to Open",
+      "quantity": 1.0,
+      "price": 4.35,
+      "value": -4.35,
+      "net_value": -4.351,
+      "commission": 0,
+      "fees": -0.001
+    },
     {
       "id": 495275103,
       "date": "2026-11-30 16:44",
@@ -3818,65 +3848,35 @@
       "net_value": -705.0,
       "commission": 0,
       "fees": -5.0
-    },
-    {
-      "id": 472340584,
-      "date": "2026-09-04 21:00",
-      "type": "Money Movement",
-      "sub_type": "Deposit",
-      "description": "ACH DEPOSIT",
-      "symbol": "",
-      "action": "",
-      "quantity": 0,
-      "price": 0,
-      "value": 25.0,
-      "net_value": 25.0,
-      "commission": 0,
-      "fees": 0.0
-    },
-    {
-      "id": 472011205,
-      "date": "2026-09-04 12:41",
-      "type": "Trade",
-      "sub_type": "Buy to Open",
-      "description": "Bought 1 SOUN @ 6.68",
-      "symbol": "SOUN",
-      "action": "Buy to Open",
-      "quantity": 1.0,
-      "price": 6.68,
-      "value": -6.68,
-      "net_value": -6.681,
-      "commission": 0,
-      "fees": -0.001
     }
   ],
   "analytics": {
-    "updated": "2026-12-01T07:30:24.105413",
+    "updated": "2026-12-02T07:30:24.544433",
     "sector_allocation": {
+      "Technology": 28.1,
       "Industrials": 0.7,
-      "Communication Services": 9.6,
-      "Technology": 27.1,
-      "Financial Services": 36.2,
-      "Basic Materials": 26.4
+      "Communication Services": 9.7,
+      "Financial Services": 36.3,
+      "Basic Materials": 25.2
     },
     "missing_sectors": [
       "Consumer Defensive",
       "Healthcare",
-      "Consumer Cyclical",
+      "Utilities",
       "Energy",
       "Real Estate",
-      "Utilities"
+      "Consumer Cyclical"
     ],
     "stats": {
-      "sharpe": -2.32,
+      "sharpe": -2.33,
       "sortino": -2.79,
-      "calmar": -2.47,
-      "max_drawdown": -38.9,
-      "volatility": 139.3,
+      "calmar": -2.44,
+      "max_drawdown": -39.5,
+      "volatility": 141.6,
       "win_rate": 34.0,
-      "var": -12.9,
-      "best_day": 18.2,
-      "worst_day": -32.4
+      "var": -13.1,
+      "best_day": 18.5,
+      "worst_day": -33.8
     }
   }
 }
