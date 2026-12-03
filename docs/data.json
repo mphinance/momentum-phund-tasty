@@ -1,11 +1,11 @@
 {
-  "last_refresh": "2026-12-02T07:30:35.679657",
+  "last_refresh": "2026-12-03T07:30:35.616015",
   "balance": {
-    "net_liq": 2083.651,
-    "net_liquidating_value": 2083.651,
-    "equity_buying_power": 75.245
+    "net_liq": 2008.071,
+    "net_liquidating_value": 2008.071,
+    "equity_buying_power": 79.184
   },
-  "ytd_deposits": 4028.0,
+  "ytd_deposits": 4053.0,
   "positions": [
     {
       "symbol": "BULL",
@@ -14,13 +14,13 @@
       "quantity": 131,
       "direction": "Long",
       "avg_open_price": 5.75621603,
-      "current_price": 4.425,
-      "p_l": -174.38929993000002,
-      "p_l_percent": -23.126582168946154,
+      "current_price": 4.115,
+      "p_l": -214.99929992999998,
+      "p_l_percent": -28.51206454807082,
       "cost_basis": 754.0642999300001,
       "multiplier": 1.0,
-      "total_value": 579.675,
-      "pct_portfolio": 27.82
+      "total_value": 539.065,
+      "pct_portfolio": 26.84
     },
     {
       "symbol": "JOBY  270115C00006000",
@@ -29,13 +29,13 @@
       "quantity": 2,
       "direction": "Long",
       "avg_open_price": 0.07,
-      "current_price": 0.06,
-      "p_l": -2.0000000000000018,
-      "p_l_percent": -14.285714285714295,
+      "current_price": 0.05,
+      "p_l": -4.000000000000001,
+      "p_l_percent": -28.571428571428577,
       "cost_basis": 14.000000000000002,
       "multiplier": 100.0,
-      "total_value": 12.0,
-      "pct_portfolio": 0.58
+      "total_value": 10.0,
+      "pct_portfolio": 0.5
     },
     {
       "symbol": "NBIS",
@@ -44,13 +44,13 @@
       "quantity": 2,
       "direction": "Long",
       "avg_open_price": 138.625,
-      "current_price": 100.195,
-      "p_l": -76.86000000000001,
-      "p_l_percent": -27.722272317403068,
+      "current_price": 100.71000000000001,
+      "p_l": -75.82999999999998,
+      "p_l_percent": -27.3507664562669,
       "cost_basis": 277.25,
       "multiplier": 1.0,
-      "total_value": 200.39,
-      "pct_portfolio": 9.62
+      "total_value": 201.42000000000002,
+      "pct_portfolio": 10.03
     },
     {
       "symbol": "RR    270319C00003000",
@@ -71,16 +71,16 @@
       "symbol": "GLXY",
       "underlying_symbol": "GLXY",
       "type": "EQUITY",
-      "quantity": 58,
+      "quantity": 60,
       "direction": "Long",
-      "avg_open_price": 13.90423276,
-      "current_price": 12.885,
-      "p_l": -59.115500079999975,
-      "p_l_percent": -7.33037757345483,
-      "cost_basis": 806.44550008,
+      "avg_open_price": 13.79173833,
+      "current_price": 10.575,
+      "p_l": -193.0042998,
+      "p_l_percent": -23.32366126032787,
+      "cost_basis": 827.5042998,
       "multiplier": 1.0,
-      "total_value": 747.33,
-      "pct_portfolio": 35.87
+      "total_value": 634.5,
+      "pct_portfolio": 31.6
     },
     {
       "symbol": "BTG",
@@ -89,16 +89,46 @@
       "quantity": 110,
       "direction": "Long",
       "avg_open_price": 4.42215091,
-      "current_price": 4.725,
-      "p_l": 33.31339989999996,
-      "p_l_percent": 6.848456693668095,
+      "current_price": 5.005,
+      "p_l": 64.11339989999999,
+      "p_l_percent": 13.180217090329915,
       "cost_basis": 486.4366001,
       "multiplier": 1.0,
-      "total_value": 519.75,
-      "pct_portfolio": 24.94
+      "total_value": 550.55,
+      "pct_portfolio": 27.42
     }
   ],
   "transactions": [
+    {
+      "id": 496228265,
+      "date": "2026-12-03 13:20",
+      "type": "Trade",
+      "sub_type": "Buy to Open",
+      "description": "Bought 2 GLXY @ 10.53",
+      "symbol": "GLXY",
+      "action": "Buy to Open",
+      "quantity": 2.0,
+      "price": 10.5294,
+      "value": -21.059,
+      "net_value": -21.061,
+      "commission": 0,
+      "fees": -0.002
+    },
+    {
+      "id": 496189756,
+      "date": "2026-12-02 22:00",
+      "type": "Money Movement",
+      "sub_type": "Deposit",
+      "description": "ACH DEPOSIT",
+      "symbol": "",
+      "action": "",
+      "quantity": 0,
+      "price": 0,
+      "value": 25.0,
+      "net_value": 25.0,
+      "commission": 0,
+      "fees": 0.0
+    },
     {
       "id": 495845089,
       "date": "2026-12-01 22:00",
@@ -3818,65 +3848,35 @@
       "net_value": -0.005,
       "commission": 0,
       "fees": 0.0
-    },
-    {
-      "id": 472361861,
-      "date": "2026-09-04 21:00",
-      "type": "Receive Deliver",
-      "sub_type": "Assignment",
-      "description": "Removal of option due to assignment",
-      "symbol": "SOUN  260904P00007000",
-      "action": "",
-      "quantity": 1.0,
-      "price": 0,
-      "value": 0.0,
-      "net_value": 0.0,
-      "commission": 0,
-      "fees": 0.0
-    },
-    {
-      "id": 472361860,
-      "date": "2026-09-04 21:00",
-      "type": "Receive Deliver",
-      "sub_type": "Buy to Open",
-      "description": "Buy to Open 100 SOUN @ 7.00",
-      "symbol": "SOUN",
-      "action": "Buy to Open",
-      "quantity": 100.0,
-      "price": 7.0,
-      "value": -700.0,
-      "net_value": -705.0,
-      "commission": 0,
-      "fees": -5.0
     }
   ],
   "analytics": {
-    "updated": "2026-12-02T07:30:24.544433",
+    "updated": "2026-12-03T07:30:27.044727",
     "sector_allocation": {
-      "Technology": 28.1,
-      "Industrials": 0.7,
-      "Communication Services": 9.7,
-      "Financial Services": 36.3,
-      "Basic Materials": 25.2
+      "Technology": 27.8,
+      "Industrials": 0.6,
+      "Communication Services": 10.4,
+      "Financial Services": 32.7,
+      "Basic Materials": 28.4
     },
     "missing_sectors": [
       "Consumer Defensive",
-      "Healthcare",
-      "Utilities",
       "Energy",
-      "Real Estate",
-      "Consumer Cyclical"
+      "Utilities",
+      "Healthcare",
+      "Consumer Cyclical",
+      "Real Estate"
     ],
     "stats": {
-      "sharpe": -2.33,
-      "sortino": -2.79,
-      "calmar": -2.44,
-      "max_drawdown": -39.5,
-      "volatility": 141.6,
-      "win_rate": 34.0,
-      "var": -13.1,
-      "best_day": 18.5,
-      "worst_day": -33.8
+      "sharpe": -1.2,
+      "sortino": -1.61,
+      "calmar": -1.98,
+      "max_drawdown": -40.9,
+      "volatility": 121.4,
+      "win_rate": 35.0,
+      "var": -10.8,
+      "best_day": 19.2,
+      "worst_day": -26.1
     }
   }
 }
