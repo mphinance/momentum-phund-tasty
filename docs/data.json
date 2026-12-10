@@ -1,11 +1,11 @@
 {
-  "last_refresh": "2026-12-09T07:31:17.868376",
+  "last_refresh": "2026-12-10T07:30:34.068052",
   "balance": {
-    "net_liq": 2018.374,
-    "net_liquidating_value": 2018.374,
-    "equity_buying_power": 69.674
+    "net_liq": 2430.504,
+    "net_liquidating_value": 2430.504,
+    "equity_buying_power": 389.674
   },
-  "ytd_deposits": 4143.0,
+  "ytd_deposits": 4493.0,
   "positions": [
     {
       "symbol": "BTG (CC)",
@@ -13,9 +13,9 @@
       "direction": "Net Long",
       "quantity": "105 / -1",
       "avg_open_price": 3.4411428571428573,
-      "current_price": 5.095,
-      "p_l": 191.65500000000003,
-      "p_l_percent": 53.043008967120564,
+      "current_price": 5.02,
+      "p_l": 192.77999999999992,
+      "p_l_percent": 53.354367319827276,
       "is_composite": true,
       "description": "True Basis: $3.44/sh",
       "cost_basis": 361.32
@@ -27,13 +27,13 @@
       "quantity": 134,
       "direction": "Long",
       "avg_open_price": 5.71130075,
-      "current_price": 3.7350000000000003,
-      "p_l": -264.8243005,
-      "p_l_percent": -34.60333882784933,
+      "current_price": 3.95,
+      "p_l": -236.01430050000002,
+      "p_l_percent": -30.838872388220846,
       "cost_basis": 765.3143005000001,
       "multiplier": 1.0,
-      "total_value": 500.49000000000007,
-      "pct_portfolio": 24.8
+      "total_value": 529.3000000000001,
+      "pct_portfolio": 21.78
     },
     {
       "symbol": "JOBY  270115C00006000",
@@ -42,13 +42,13 @@
       "quantity": 2,
       "direction": "Long",
       "avg_open_price": 0.07,
-      "current_price": 0.06,
-      "p_l": -2.0000000000000018,
-      "p_l_percent": -14.285714285714295,
+      "current_price": 0.04,
+      "p_l": -6.000000000000001,
+      "p_l_percent": -42.85714285714286,
       "cost_basis": 14.000000000000002,
       "multiplier": 100.0,
-      "total_value": 12.0,
-      "pct_portfolio": 0.59
+      "total_value": 8.0,
+      "pct_portfolio": 0.33
     },
     {
       "symbol": "NBIS",
@@ -57,13 +57,13 @@
       "quantity": 2,
       "direction": "Long",
       "avg_open_price": 138.625,
-      "current_price": 92.1,
-      "p_l": -93.05000000000001,
-      "p_l_percent": -33.561767357980166,
+      "current_price": 98.72999999999999,
+      "p_l": -79.79000000000002,
+      "p_l_percent": -28.779080252479716,
       "cost_basis": 277.25,
       "multiplier": 1.0,
-      "total_value": 184.2,
-      "pct_portfolio": 9.13
+      "total_value": 197.45999999999998,
+      "pct_portfolio": 8.12
     },
     {
       "symbol": "RR    270319C00003000",
@@ -78,7 +78,7 @@
       "cost_basis": 24.0,
       "multiplier": 100.0,
       "total_value": 1.0,
-      "pct_portfolio": 0.05
+      "pct_portfolio": 0.04
     },
     {
       "symbol": "GLXY",
@@ -87,16 +87,31 @@
       "quantity": 72,
       "direction": "Long",
       "avg_open_price": 13.26130972,
-      "current_price": 10.254999999999999,
-      "p_l": -216.45429984000006,
-      "p_l_percent": -22.66977985942101,
+      "current_price": 10.879999999999999,
+      "p_l": -171.45429984000006,
+      "p_l_percent": -17.95682153783526,
       "cost_basis": 954.81429984,
       "multiplier": 1.0,
-      "total_value": 738.3599999999999,
-      "pct_portfolio": 36.58
+      "total_value": 783.3599999999999,
+      "pct_portfolio": 32.23
     }
   ],
   "transactions": [
+    {
+      "id": 497979912,
+      "date": "2026-12-09 22:00",
+      "type": "Money Movement",
+      "sub_type": "Deposit",
+      "description": "ACH DEPOSIT",
+      "symbol": "",
+      "action": "",
+      "quantity": 0,
+      "price": 0,
+      "value": 350.0,
+      "net_value": 350.0,
+      "commission": 0,
+      "fees": 0.0
+    },
     {
       "id": 497682093,
       "date": "2026-12-09 13:15",
@@ -3831,50 +3846,35 @@
       "net_value": -22.371,
       "commission": 0,
       "fees": -0.001
-    },
-    {
-      "id": 474502495,
-      "date": "2026-09-15 18:58",
-      "type": "Trade",
-      "sub_type": "Buy to Open",
-      "description": "Bought 1 ONDS @ 7.30",
-      "symbol": "ONDS",
-      "action": "Buy to Open",
-      "quantity": 1.0,
-      "price": 7.305,
-      "value": -7.305,
-      "net_value": -7.306,
-      "commission": 0,
-      "fees": -0.001
     }
   ],
   "analytics": {
-    "updated": "2026-12-09T07:30:41.524856",
+    "updated": "2026-12-10T07:30:25.244457",
     "sector_allocation": {
-      "Basic Materials": 28.1,
-      "Technology": 25.1,
-      "Industrials": 0.7,
-      "Communication Services": 9.2,
-      "Financial Services": 37.0
+      "Basic Materials": 26.7,
+      "Technology": 25.5,
+      "Industrials": 0.4,
+      "Communication Services": 9.6,
+      "Financial Services": 37.8
     },
     "missing_sectors": [
-      "Real Estate",
       "Healthcare",
-      "Energy",
+      "Real Estate",
       "Consumer Defensive",
       "Utilities",
-      "Consumer Cyclical"
+      "Consumer Cyclical",
+      "Energy"
     ],
     "stats": {
-      "sharpe": -1.51,
-      "sortino": -2.0,
-      "calmar": -2.29,
-      "max_drawdown": -37.4,
-      "volatility": 117.5,
-      "win_rate": 37.0,
-      "var": -10.6,
-      "best_day": 19.1,
-      "worst_day": -25.9
+      "sharpe": -0.64,
+      "sortino": -0.89,
+      "calmar": -1.96,
+      "max_drawdown": -30.9,
+      "volatility": 103.2,
+      "win_rate": 38.0,
+      "var": -9.1,
+      "best_day": 15.8,
+      "worst_day": -21.5
     }
   }
 }
