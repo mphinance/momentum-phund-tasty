@@ -1,9 +1,9 @@
 {
-  "last_refresh": "2026-12-11T07:30:41.803360",
+  "last_refresh": "2026-12-14T07:30:35.617308",
   "balance": {
-    "net_liq": 2371.474,
-    "net_liquidating_value": 2371.474,
-    "equity_buying_power": 33.731
+    "net_liq": 2234.688,
+    "net_liquidating_value": 2234.688,
+    "equity_buying_power": 17.117
   },
   "ytd_deposits": 4493.0,
   "positions": [
@@ -11,16 +11,16 @@
       "symbol": "GLXY",
       "underlying_symbol": "GLXY",
       "type": "EQUITY",
-      "quantity": 80,
+      "quantity": 81,
       "direction": "Long",
-      "avg_open_price": 12.93312,
-      "current_price": 10.265,
-      "p_l": -213.4496,
-      "p_l_percent": -20.630134105304833,
-      "cost_basis": 1034.6496,
+      "avg_open_price": 12.88739753,
+      "current_price": 9.075,
+      "p_l": -308.80419993000004,
+      "p_l_percent": -29.582369296246895,
+      "cost_basis": 1043.87919993,
       "multiplier": 1.0,
-      "total_value": 821.2,
-      "pct_portfolio": 34.63
+      "total_value": 735.0749999999999,
+      "pct_portfolio": 32.89
     },
     {
       "symbol": "BTG (CC)",
@@ -28,12 +28,27 @@
       "direction": "Net Long",
       "quantity": "115 / -1",
       "avg_open_price": 3.569330434782609,
-      "current_price": 5.0,
-      "p_l": 174.527,
-      "p_l_percent": 42.51850913458375,
+      "current_price": 4.805,
+      "p_l": 152.10199999999992,
+      "p_l_percent": 37.05529961775803,
       "is_composite": true,
       "description": "True Basis: $3.57/sh",
       "cost_basis": 410.473
+    },
+    {
+      "symbol": "BULL",
+      "underlying_symbol": "BULL",
+      "type": "EQUITY",
+      "quantity": 202,
+      "direction": "Long",
+      "avg_open_price": 5.0973104,
+      "current_price": 3.755,
+      "p_l": -271.14670079999996,
+      "p_l_percent": -26.33369943490198,
+      "cost_basis": 1029.6567008,
+      "multiplier": 1.0,
+      "total_value": 758.51,
+      "pct_portfolio": 33.94
     },
     {
       "symbol": "JOBY  270115C00006000",
@@ -42,28 +57,13 @@
       "quantity": 2,
       "direction": "Long",
       "avg_open_price": 0.07,
-      "current_price": 0.04,
-      "p_l": -6.000000000000001,
-      "p_l_percent": -42.85714285714286,
+      "current_price": 0.03,
+      "p_l": -8.000000000000002,
+      "p_l_percent": -57.14285714285715,
       "cost_basis": 14.000000000000002,
       "multiplier": 100.0,
-      "total_value": 8.0,
-      "pct_portfolio": 0.34
-    },
-    {
-      "symbol": "BULL",
-      "underlying_symbol": "BULL",
-      "type": "EQUITY",
-      "quantity": 200,
-      "direction": "Long",
-      "avg_open_price": 5.1110335,
-      "current_price": 3.79,
-      "p_l": -264.2066999999999,
-      "p_l_percent": -25.846700085217588,
-      "cost_basis": 1022.2067,
-      "multiplier": 1.0,
-      "total_value": 758.0,
-      "pct_portfolio": 31.96
+      "total_value": 6.0,
+      "pct_portfolio": 0.27
     },
     {
       "symbol": "NBIS",
@@ -72,13 +72,13 @@
       "quantity": 2,
       "direction": "Long",
       "avg_open_price": 138.625,
-      "current_price": 92.39500000000001,
-      "p_l": -92.45999999999998,
-      "p_l_percent": -33.348963029756526,
+      "current_price": 83.55000000000001,
+      "p_l": -110.14999999999998,
+      "p_l_percent": -39.72948602344454,
       "cost_basis": 277.25,
       "multiplier": 1.0,
-      "total_value": 184.79000000000002,
-      "pct_portfolio": 7.79
+      "total_value": 167.10000000000002,
+      "pct_portfolio": 7.48
     },
     {
       "symbol": "RR    270319C00003000",
@@ -87,16 +87,61 @@
       "quantity": 1,
       "direction": "Long",
       "avg_open_price": 0.24,
-      "current_price": 0.02,
-      "p_l": -22.0,
-      "p_l_percent": -91.66666666666666,
+      "current_price": 0.01,
+      "p_l": -23.0,
+      "p_l_percent": -95.83333333333334,
       "cost_basis": 24.0,
       "multiplier": 100.0,
-      "total_value": 2.0,
-      "pct_portfolio": 0.08
+      "total_value": 1.0,
+      "pct_portfolio": 0.04
     }
   ],
   "transactions": [
+    {
+      "id": 498810296,
+      "date": "2026-12-14 13:18",
+      "type": "Trade",
+      "sub_type": "Buy to Open",
+      "description": "Bought 2 BULL @ 3.72",
+      "symbol": "BULL",
+      "action": "Buy to Open",
+      "quantity": 2.0,
+      "price": 3.725,
+      "value": -7.45,
+      "net_value": -7.452,
+      "commission": 0,
+      "fees": -0.002
+    },
+    {
+      "id": 498810130,
+      "date": "2026-12-14 13:16",
+      "type": "Trade",
+      "sub_type": "Buy to Open",
+      "description": "Bought 1 GLXY @ 9.23",
+      "symbol": "GLXY",
+      "action": "Buy to Open",
+      "quantity": 1.0,
+      "price": 9.2296,
+      "value": -9.23,
+      "net_value": -9.231,
+      "commission": 0,
+      "fees": -0.001
+    },
+    {
+      "id": 498770695,
+      "date": "2026-12-12 17:34",
+      "type": "Money Movement",
+      "sub_type": "Balance Adjustment",
+      "description": "Regulatory fee adjustment",
+      "symbol": "",
+      "action": "",
+      "quantity": 0,
+      "price": 0,
+      "value": 0.069,
+      "net_value": 0.069,
+      "commission": 0,
+      "fees": 0.0
+    },
     {
       "id": 498251709,
       "date": "2026-12-10 19:05",
@@ -3801,80 +3846,35 @@
       "net_value": -555.0,
       "commission": 0,
       "fees": -5.0
-    },
-    {
-      "id": 475669427,
-      "date": "2026-09-18 21:00",
-      "type": "Money Movement",
-      "sub_type": "Dividend",
-      "description": "NEOS ETF TRUST",
-      "symbol": "QQQI",
-      "action": "",
-      "quantity": 0,
-      "price": 0,
-      "value": 0.63,
-      "net_value": 0.63,
-      "commission": 0,
-      "fees": 0.0
-    },
-    {
-      "id": 475669426,
-      "date": "2026-09-18 21:00",
-      "type": "Money Movement",
-      "sub_type": "Deposit",
-      "description": "ACH DEPOSIT",
-      "symbol": "",
-      "action": "",
-      "quantity": 0,
-      "price": 0,
-      "value": 20.0,
-      "net_value": 20.0,
-      "commission": 0,
-      "fees": 0.0
-    },
-    {
-      "id": 475726098,
-      "date": "2026-09-18 20:00",
-      "type": "Receive Deliver",
-      "sub_type": "Expiration",
-      "description": "Removal of 1.0 SOUN 09/18/26 Call 7.00 due to expiration.",
-      "symbol": "SOUN  260918C00007000",
-      "action": "Buy to Close",
-      "quantity": 1.0,
-      "price": 0,
-      "value": 0.0,
-      "net_value": 0.0,
-      "commission": 0,
-      "fees": 0.0
     }
   ],
   "analytics": {
-    "updated": "2026-12-11T07:30:32.071055",
+    "updated": "2026-12-14T07:30:26.767077",
     "sector_allocation": {
-      "Financial Services": 34.8,
-      "Basic Materials": 24.8,
-      "Industrials": 0.4,
-      "Technology": 32.1,
-      "Communication Services": 7.8
+      "Financial Services": 33.0,
+      "Basic Materials": 25.2,
+      "Technology": 34.0,
+      "Industrials": 0.3,
+      "Communication Services": 7.5
     },
     "missing_sectors": [
-      "Utilities",
+      "Consumer Defensive",
       "Energy",
       "Healthcare",
-      "Consumer Defensive",
+      "Utilities",
       "Consumer Cyclical",
       "Real Estate"
     ],
     "stats": {
-      "sharpe": -1.24,
-      "sortino": -1.65,
-      "calmar": -3.29,
-      "max_drawdown": -24.3,
-      "volatility": 114.0,
+      "sharpe": -1.29,
+      "sortino": -1.7,
+      "calmar": -3.12,
+      "max_drawdown": -26.5,
+      "volatility": 120.2,
       "win_rate": 38.0,
-      "var": -10.2,
-      "best_day": 16.2,
-      "worst_day": -22.5
+      "var": -10.8,
+      "best_day": 17.2,
+      "worst_day": -24.8
     }
   }
 }
