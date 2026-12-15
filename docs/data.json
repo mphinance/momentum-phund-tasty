@@ -1,12 +1,25 @@
 {
-  "last_refresh": "2026-12-14T07:30:35.617308",
+  "last_refresh": "2026-12-15T07:30:55.950726",
   "balance": {
-    "net_liq": 2234.688,
-    "net_liquidating_value": 2234.688,
+    "net_liq": 2236.235,
+    "net_liquidating_value": 2236.235,
     "equity_buying_power": 17.117
   },
   "ytd_deposits": 4493.0,
   "positions": [
+    {
+      "symbol": "BTG (CC)",
+      "type": "Covered Call",
+      "direction": "Net Long",
+      "quantity": "115 / -1",
+      "avg_open_price": 3.569330434782609,
+      "current_price": 4.825,
+      "p_l": 154.402,
+      "p_l_percent": 37.61562879897094,
+      "is_composite": true,
+      "description": "True Basis: $3.57/sh",
+      "cost_basis": 410.473
+    },
     {
       "symbol": "GLXY",
       "underlying_symbol": "GLXY",
@@ -14,26 +27,13 @@
       "quantity": 81,
       "direction": "Long",
       "avg_open_price": 12.88739753,
-      "current_price": 9.075,
-      "p_l": -308.80419993000004,
-      "p_l_percent": -29.582369296246895,
+      "current_price": 9.105,
+      "p_l": -306.3741999299999,
+      "p_l_percent": -29.349583740201417,
       "cost_basis": 1043.87919993,
       "multiplier": 1.0,
-      "total_value": 735.0749999999999,
-      "pct_portfolio": 32.89
-    },
-    {
-      "symbol": "BTG (CC)",
-      "type": "Covered Call",
-      "direction": "Net Long",
-      "quantity": "115 / -1",
-      "avg_open_price": 3.569330434782609,
-      "current_price": 4.805,
-      "p_l": 152.10199999999992,
-      "p_l_percent": 37.05529961775803,
-      "is_composite": true,
-      "description": "True Basis: $3.57/sh",
-      "cost_basis": 410.473
+      "total_value": 737.505,
+      "pct_portfolio": 32.98
     },
     {
       "symbol": "BULL",
@@ -42,13 +42,13 @@
       "quantity": 202,
       "direction": "Long",
       "avg_open_price": 5.0973104,
-      "current_price": 3.755,
-      "p_l": -271.14670079999996,
-      "p_l_percent": -26.33369943490198,
+      "current_price": 3.75,
+      "p_l": -272.1567007999999,
+      "p_l_percent": -26.43179038106056,
       "cost_basis": 1029.6567008,
       "multiplier": 1.0,
-      "total_value": 758.51,
-      "pct_portfolio": 33.94
+      "total_value": 757.5,
+      "pct_portfolio": 33.87
     },
     {
       "symbol": "JOBY  270115C00006000",
@@ -72,13 +72,13 @@
       "quantity": 2,
       "direction": "Long",
       "avg_open_price": 138.625,
-      "current_price": 83.55000000000001,
-      "p_l": -110.14999999999998,
-      "p_l_percent": -39.72948602344454,
+      "current_price": 86.79499999999999,
+      "p_l": -103.66000000000003,
+      "p_l_percent": -37.38863841298468,
       "cost_basis": 277.25,
       "multiplier": 1.0,
-      "total_value": 167.10000000000002,
-      "pct_portfolio": 7.48
+      "total_value": 173.58999999999997,
+      "pct_portfolio": 7.76
     },
     {
       "symbol": "RR    270319C00003000",
@@ -3849,28 +3849,28 @@
     }
   ],
   "analytics": {
-    "updated": "2026-12-14T07:30:26.767077",
+    "updated": "2026-12-15T07:30:46.489418",
     "sector_allocation": {
-      "Financial Services": 33.0,
       "Basic Materials": 25.2,
-      "Technology": 34.0,
+      "Financial Services": 32.9,
+      "Technology": 33.8,
       "Industrials": 0.3,
-      "Communication Services": 7.5
+      "Communication Services": 7.7
     },
     "missing_sectors": [
-      "Consumer Defensive",
-      "Energy",
-      "Healthcare",
-      "Utilities",
       "Consumer Cyclical",
+      "Consumer Defensive",
+      "Healthcare",
+      "Energy",
+      "Utilities",
       "Real Estate"
     ],
     "stats": {
       "sharpe": -1.29,
       "sortino": -1.7,
       "calmar": -3.12,
-      "max_drawdown": -26.5,
-      "volatility": 120.2,
+      "max_drawdown": -26.4,
+      "volatility": 120.1,
       "win_rate": 38.0,
       "var": -10.8,
       "best_day": 17.2,
