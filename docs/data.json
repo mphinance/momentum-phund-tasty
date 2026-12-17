@@ -1,11 +1,11 @@
 {
-  "last_refresh": "2026-12-16T07:30:33.376192",
+  "last_refresh": "2026-12-17T07:30:34.276861",
   "balance": {
-    "net_liq": 2184.877,
-    "net_liquidating_value": 2184.877,
-    "equity_buying_power": 8.727
+    "net_liq": 2371.742,
+    "net_liquidating_value": 2371.742,
+    "equity_buying_power": 33.727
   },
-  "ytd_deposits": 4493.0,
+  "ytd_deposits": 4518.0,
   "positions": [
     {
       "symbol": "BULL",
@@ -14,13 +14,13 @@
       "quantity": 206,
       "direction": "Long",
       "avg_open_price": 5.06935291,
-      "current_price": 3.61,
-      "p_l": -300.62669946000005,
-      "p_l_percent": -28.787755279795668,
+      "current_price": 3.855,
+      "p_l": -250.15669946000003,
+      "p_l_percent": -23.954791302939693,
       "cost_basis": 1044.28669946,
       "multiplier": 1.0,
-      "total_value": 743.66,
-      "pct_portfolio": 34.04
+      "total_value": 794.13,
+      "pct_portfolio": 33.48
     },
     {
       "symbol": "BTG (CC)",
@@ -28,9 +28,9 @@
       "direction": "Net Long",
       "quantity": "115 / -1",
       "avg_open_price": 3.5530695652173914,
-      "current_price": 4.695,
-      "p_l": 139.32200000000006,
-      "p_l_percent": 34.09715542959793,
+      "current_price": 4.9399999999999995,
+      "p_l": 162.4969999999999,
+      "p_l_percent": 39.76891995408744,
       "is_composite": true,
       "description": "True Basis: $3.55/sh",
       "cost_basis": 408.603
@@ -42,13 +42,13 @@
       "quantity": 100,
       "direction": "Long",
       "avg_open_price": 12.114174,
-      "current_price": 8.96,
-      "p_l": -315.41739999999993,
-      "p_l_percent": -26.037053785095036,
+      "current_price": 9.685,
+      "p_l": -242.9174,
+      "p_l_percent": -20.05232878444704,
       "cost_basis": 1211.4174,
       "multiplier": 1.0,
-      "total_value": 896.0000000000001,
-      "pct_portfolio": 41.01
+      "total_value": 968.5,
+      "pct_portfolio": 40.83
     },
     {
       "symbol": "JOBY  270115C00006000",
@@ -63,7 +63,7 @@
       "cost_basis": 14.000000000000002,
       "multiplier": 100.0,
       "total_value": 4.0,
-      "pct_portfolio": 0.18
+      "pct_portfolio": 0.17
     },
     {
       "symbol": "RR    270319C00003000",
@@ -78,10 +78,25 @@
       "cost_basis": 24.0,
       "multiplier": 100.0,
       "total_value": 1.0,
-      "pct_portfolio": 0.05
+      "pct_portfolio": 0.04
     }
   ],
   "transactions": [
+    {
+      "id": 499892432,
+      "date": "2026-12-16 22:00",
+      "type": "Money Movement",
+      "sub_type": "Deposit",
+      "description": "ACH DEPOSIT",
+      "symbol": "",
+      "action": "",
+      "quantity": 0,
+      "price": 0,
+      "value": 25.0,
+      "net_value": 25.0,
+      "commission": 0,
+      "fees": 0.0
+    },
     {
       "id": 499502135,
       "date": "2026-12-15 22:00",
@@ -3816,50 +3831,35 @@
       "net_value": 25.0,
       "commission": 0,
       "fees": 0.0
-    },
-    {
-      "id": 476131155,
-      "date": "2026-09-21 19:17",
-      "type": "Trade",
-      "sub_type": "Sell to Open",
-      "description": "Sold 1 ACHR 10/16/26 Call 6.00 @ 0.17",
-      "symbol": "ACHR  261016C00006000",
-      "action": "Sell to Open",
-      "quantity": 1.0,
-      "price": 0.17,
-      "value": 17.0,
-      "net_value": 15.867,
-      "commission": -1.0,
-      "fees": -0.133
     }
   ],
   "analytics": {
-    "updated": "2026-12-16T07:30:24.707087",
+    "updated": "2026-12-17T07:30:25.326511",
     "sector_allocation": {
-      "Technology": 33.9,
-      "Basic Materials": 25.0,
-      "Financial Services": 40.9,
+      "Technology": 34.0,
+      "Basic Materials": 24.4,
+      "Financial Services": 41.4,
       "Industrials": 0.2
     },
     "missing_sectors": [
-      "Communication Services",
-      "Consumer Defensive",
       "Energy",
+      "Communication Services",
       "Healthcare",
-      "Utilities",
+      "Consumer Defensive",
       "Real Estate",
+      "Utilities",
       "Consumer Cyclical"
     ],
     "stats": {
-      "sharpe": -0.42,
-      "sortino": -0.63,
-      "calmar": -1.98,
-      "max_drawdown": -27.4,
-      "volatility": 107.4,
-      "win_rate": 39.0,
-      "var": -9.4,
-      "best_day": 17.6,
-      "worst_day": -17.7
+      "sharpe": -0.4,
+      "sortino": -0.59,
+      "calmar": -1.93,
+      "max_drawdown": -25.1,
+      "volatility": 98.1,
+      "win_rate": 40.0,
+      "var": -8.6,
+      "best_day": 16.2,
+      "worst_day": -16.3
     }
   }
 }
