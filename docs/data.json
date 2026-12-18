@@ -1,11 +1,11 @@
 {
-  "last_refresh": "2026-12-17T07:30:34.276861",
+  "last_refresh": "2026-12-18T07:30:34.534604",
   "balance": {
-    "net_liq": 2371.742,
-    "net_liquidating_value": 2371.742,
-    "equity_buying_power": 33.727
+    "net_liq": 2438.136,
+    "net_liquidating_value": 2438.136,
+    "equity_buying_power": 5.136
   },
-  "ytd_deposits": 4518.0,
+  "ytd_deposits": 4538.0,
   "positions": [
     {
       "symbol": "BULL",
@@ -14,13 +14,28 @@
       "quantity": 206,
       "direction": "Long",
       "avg_open_price": 5.06935291,
-      "current_price": 3.855,
-      "p_l": -250.15669946000003,
-      "p_l_percent": -23.954791302939693,
+      "current_price": 3.965,
+      "p_l": -227.49669946000006,
+      "p_l_percent": -21.78488910924926,
       "cost_basis": 1044.28669946,
       "multiplier": 1.0,
-      "total_value": 794.13,
-      "pct_portfolio": 33.48
+      "total_value": 816.79,
+      "pct_portfolio": 33.5
+    },
+    {
+      "symbol": "SPYI",
+      "underlying_symbol": "SPYI",
+      "type": "EQUITY",
+      "quantity": 1,
+      "direction": "Long",
+      "avg_open_price": 48.59,
+      "current_price": 49.47,
+      "p_l": 0.8799999999999955,
+      "p_l_percent": 1.8110722370858108,
+      "cost_basis": 48.59,
+      "multiplier": 1.0,
+      "total_value": 49.47,
+      "pct_portfolio": 2.03
     },
     {
       "symbol": "BTG (CC)",
@@ -28,9 +43,9 @@
       "direction": "Net Long",
       "quantity": "115 / -1",
       "avg_open_price": 3.5530695652173914,
-      "current_price": 4.9399999999999995,
-      "p_l": 162.4969999999999,
-      "p_l_percent": 39.76891995408744,
+      "current_price": 4.779999999999999,
+      "p_l": 142.09699999999992,
+      "p_l_percent": 34.77629875453678,
       "is_composite": true,
       "description": "True Basis: $3.55/sh",
       "cost_basis": 408.603
@@ -42,13 +57,13 @@
       "quantity": 100,
       "direction": "Long",
       "avg_open_price": 12.114174,
-      "current_price": 9.685,
-      "p_l": -242.9174,
-      "p_l_percent": -20.05232878444704,
+      "current_price": 10.23,
+      "p_l": -188.4174,
+      "p_l_percent": -15.553466542580615,
       "cost_basis": 1211.4174,
       "multiplier": 1.0,
-      "total_value": 968.5,
-      "pct_portfolio": 40.83
+      "total_value": 1023.0,
+      "pct_portfolio": 41.96
     },
     {
       "symbol": "JOBY  270115C00006000",
@@ -57,13 +72,13 @@
       "quantity": 2,
       "direction": "Long",
       "avg_open_price": 0.07,
-      "current_price": 0.02,
-      "p_l": -10.0,
-      "p_l_percent": -71.42857142857142,
+      "current_price": 0.0029,
+      "p_l": -13.420000000000002,
+      "p_l_percent": -95.85714285714285,
       "cost_basis": 14.000000000000002,
       "multiplier": 100.0,
-      "total_value": 4.0,
-      "pct_portfolio": 0.17
+      "total_value": 0.58,
+      "pct_portfolio": 0.02
     },
     {
       "symbol": "RR    270319C00003000",
@@ -72,16 +87,46 @@
       "quantity": 1,
       "direction": "Long",
       "avg_open_price": 0.24,
-      "current_price": 0.01,
-      "p_l": -23.0,
-      "p_l_percent": -95.83333333333334,
+      "current_price": 0.02,
+      "p_l": -22.0,
+      "p_l_percent": -91.66666666666666,
       "cost_basis": 24.0,
       "multiplier": 100.0,
-      "total_value": 1.0,
-      "pct_portfolio": 0.04
+      "total_value": 2.0,
+      "pct_portfolio": 0.08
     }
   ],
   "transactions": [
+    {
+      "id": 500309087,
+      "date": "2026-12-17 22:00",
+      "type": "Money Movement",
+      "sub_type": "Deposit",
+      "description": "ACH DEPOSIT",
+      "symbol": "",
+      "action": "",
+      "quantity": 0,
+      "price": 0,
+      "value": 20.0,
+      "net_value": 20.0,
+      "commission": 0,
+      "fees": 0.0
+    },
+    {
+      "id": 499962078,
+      "date": "2026-12-17 13:36",
+      "type": "Trade",
+      "sub_type": "Buy to Open",
+      "description": "Bought 1 SPYI @ 48.59",
+      "symbol": "SPYI",
+      "action": "Buy to Open",
+      "quantity": 1.0,
+      "price": 48.59,
+      "value": -48.59,
+      "net_value": -48.591,
+      "commission": 0,
+      "fees": -0.001
+    },
     {
       "id": 499892432,
       "date": "2026-12-16 22:00",
@@ -3801,65 +3846,35 @@
       "net_value": -3.412,
       "commission": 0,
       "fees": -0.002
-    },
-    {
-      "id": 476385226,
-      "date": "2026-09-22 16:42",
-      "type": "Trade",
-      "sub_type": "Sell to Close",
-      "description": "Sold 2 QQQI @ 55.70",
-      "symbol": "QQQI",
-      "action": "Sell to Close",
-      "quantity": 2.0,
-      "price": 55.7,
-      "value": 111.4,
-      "net_value": 111.388,
-      "commission": 0,
-      "fees": -0.012
-    },
-    {
-      "id": 476195050,
-      "date": "2026-09-21 21:00",
-      "type": "Money Movement",
-      "sub_type": "Deposit",
-      "description": "ACH DEPOSIT",
-      "symbol": "",
-      "action": "",
-      "quantity": 0,
-      "price": 0,
-      "value": 25.0,
-      "net_value": 25.0,
-      "commission": 0,
-      "fees": 0.0
     }
   ],
   "analytics": {
-    "updated": "2026-12-17T07:30:25.326511",
+    "updated": "2026-12-18T07:30:25.642353",
     "sector_allocation": {
-      "Technology": 34.0,
-      "Basic Materials": 24.4,
-      "Financial Services": 41.4,
-      "Industrials": 0.2
+      "Technology": 33.4,
+      "Basic Materials": 22.5,
+      "Financial Services": 41.9,
+      "Industrials": 0.1
     },
     "missing_sectors": [
-      "Energy",
-      "Communication Services",
-      "Healthcare",
-      "Consumer Defensive",
       "Real Estate",
+      "Consumer Defensive",
+      "Energy",
       "Utilities",
-      "Consumer Cyclical"
+      "Healthcare",
+      "Consumer Cyclical",
+      "Communication Services"
     ],
     "stats": {
-      "sharpe": -0.4,
-      "sortino": -0.59,
-      "calmar": -1.93,
-      "max_drawdown": -25.1,
-      "volatility": 98.1,
-      "win_rate": 40.0,
-      "var": -8.6,
-      "best_day": 16.2,
-      "worst_day": -16.3
+      "sharpe": -0.79,
+      "sortino": -1.17,
+      "calmar": -2.45,
+      "max_drawdown": -24.6,
+      "volatility": 95.0,
+      "win_rate": 37.0,
+      "var": -8.4,
+      "best_day": 15.8,
+      "worst_day": -15.8
     }
   }
 }
