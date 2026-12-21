@@ -1,9 +1,9 @@
 {
-  "last_refresh": "2026-12-18T07:30:34.534604",
+  "last_refresh": "2026-12-21T07:30:51.734046",
   "balance": {
-    "net_liq": 2438.136,
-    "net_liquidating_value": 2438.136,
-    "equity_buying_power": 5.136
+    "net_liq": 2557.81,
+    "net_liquidating_value": 2557.81,
+    "equity_buying_power": 5.15
   },
   "ytd_deposits": 4538.0,
   "positions": [
@@ -14,13 +14,13 @@
       "quantity": 206,
       "direction": "Long",
       "avg_open_price": 5.06935291,
-      "current_price": 3.965,
-      "p_l": -227.49669946000006,
-      "p_l_percent": -21.78488910924926,
+      "current_price": 4.045,
+      "p_l": -211.01669946000004,
+      "p_l_percent": -20.206778422928938,
       "cost_basis": 1044.28669946,
       "multiplier": 1.0,
-      "total_value": 816.79,
-      "pct_portfolio": 33.5
+      "total_value": 833.27,
+      "pct_portfolio": 32.58
     },
     {
       "symbol": "SPYI",
@@ -29,26 +29,28 @@
       "quantity": 1,
       "direction": "Long",
       "avg_open_price": 48.59,
-      "current_price": 49.47,
-      "p_l": 0.8799999999999955,
-      "p_l_percent": 1.8110722370858108,
+      "current_price": 50.845,
+      "p_l": 2.2549999999999955,
+      "p_l_percent": 4.640872607532405,
       "cost_basis": 48.59,
       "multiplier": 1.0,
-      "total_value": 49.47,
-      "pct_portfolio": 2.03
+      "total_value": 50.845,
+      "pct_portfolio": 1.99
     },
     {
-      "symbol": "BTG (CC)",
-      "type": "Covered Call",
-      "direction": "Net Long",
-      "quantity": "115 / -1",
-      "avg_open_price": 3.5530695652173914,
-      "current_price": 4.779999999999999,
-      "p_l": 142.09699999999992,
-      "p_l_percent": 34.77629875453678,
-      "is_composite": true,
-      "description": "True Basis: $3.55/sh",
-      "cost_basis": 408.603
+      "symbol": "BTG",
+      "underlying_symbol": "BTG",
+      "type": "EQUITY",
+      "quantity": 115,
+      "direction": "Long",
+      "avg_open_price": 4.47987913,
+      "current_price": 4.805,
+      "p_l": 37.38890005000001,
+      "p_l_percent": 7.2573580796587285,
+      "cost_basis": 515.18609995,
+      "multiplier": 1.0,
+      "total_value": 552.5749999999999,
+      "pct_portfolio": 21.6
     },
     {
       "symbol": "GLXY",
@@ -57,13 +59,13 @@
       "quantity": 100,
       "direction": "Long",
       "avg_open_price": 12.114174,
-      "current_price": 10.23,
-      "p_l": -188.4174,
-      "p_l_percent": -15.553466542580615,
+      "current_price": 10.855,
+      "p_l": -125.91739999999999,
+      "p_l_percent": -10.394220852366821,
       "cost_basis": 1211.4174,
       "multiplier": 1.0,
-      "total_value": 1023.0,
-      "pct_portfolio": 41.96
+      "total_value": 1085.5,
+      "pct_portfolio": 42.44
     },
     {
       "symbol": "JOBY  270115C00006000",
@@ -72,13 +74,13 @@
       "quantity": 2,
       "direction": "Long",
       "avg_open_price": 0.07,
-      "current_price": 0.0029,
-      "p_l": -13.420000000000002,
-      "p_l_percent": -95.85714285714285,
+      "current_price": 0.03,
+      "p_l": -8.000000000000002,
+      "p_l_percent": -57.14285714285715,
       "cost_basis": 14.000000000000002,
       "multiplier": 100.0,
-      "total_value": 0.58,
-      "pct_portfolio": 0.02
+      "total_value": 6.0,
+      "pct_portfolio": 0.23
     },
     {
       "symbol": "RR    270319C00003000",
@@ -87,16 +89,46 @@
       "quantity": 1,
       "direction": "Long",
       "avg_open_price": 0.24,
-      "current_price": 0.02,
-      "p_l": -22.0,
-      "p_l_percent": -91.66666666666666,
+      "current_price": 0.01,
+      "p_l": -23.0,
+      "p_l_percent": -95.83333333333334,
       "cost_basis": 24.0,
       "multiplier": 100.0,
-      "total_value": 2.0,
-      "pct_portfolio": 0.08
+      "total_value": 1.0,
+      "pct_portfolio": 0.04
     }
   ],
   "transactions": [
+    {
+      "id": 500795536,
+      "date": "2026-12-19 19:30",
+      "type": "Money Movement",
+      "sub_type": "Balance Adjustment",
+      "description": "Regulatory fee adjustment",
+      "symbol": "",
+      "action": "",
+      "quantity": 0,
+      "price": 0,
+      "value": 0.014,
+      "net_value": 0.014,
+      "commission": 0,
+      "fees": 0.0
+    },
+    {
+      "id": 500765295,
+      "date": "2026-12-18 21:00",
+      "type": "Receive Deliver",
+      "sub_type": "Expiration",
+      "description": "Removal of 1.0 BTG 12/18/26 Call 5.00 due to expiration.",
+      "symbol": "BTG   261218C00005000",
+      "action": "Buy to Close",
+      "quantity": 1.0,
+      "price": 0,
+      "value": 0.0,
+      "net_value": 0.0,
+      "commission": 0,
+      "fees": 0.0
+    },
     {
       "id": 500309087,
       "date": "2026-12-17 22:00",
@@ -3816,65 +3848,35 @@
       "net_value": 7.867,
       "commission": -1.0,
       "fees": -0.133
-    },
-    {
-      "id": 476390298,
-      "date": "2026-09-22 16:50",
-      "type": "Trade",
-      "sub_type": "Buy to Open",
-      "description": "Bought 1 RR 03/19/27 Call 3.00 @ 0.24",
-      "symbol": "RR    270319C00003000",
-      "action": "Buy to Open",
-      "quantity": 1.0,
-      "price": 0.24,
-      "value": -24.0,
-      "net_value": -25.12,
-      "commission": -1.0,
-      "fees": -0.12000000000000001
-    },
-    {
-      "id": 476386335,
-      "date": "2026-09-22 16:45",
-      "type": "Trade",
-      "sub_type": "Buy to Open",
-      "description": "Bought 2 RR @ 1.70",
-      "symbol": "RR",
-      "action": "Buy to Open",
-      "quantity": 2.0,
-      "price": 1.705,
-      "value": -3.41,
-      "net_value": -3.412,
-      "commission": 0,
-      "fees": -0.002
     }
   ],
   "analytics": {
-    "updated": "2026-12-18T07:30:25.642353",
+    "updated": "2026-12-21T07:30:43.117748",
     "sector_allocation": {
-      "Technology": 33.4,
-      "Basic Materials": 22.5,
-      "Financial Services": 41.9,
-      "Industrials": 0.1
+      "Technology": 33.0,
+      "Basic Materials": 21.9,
+      "Financial Services": 42.9,
+      "Industrials": 0.3
     },
     "missing_sectors": [
-      "Real Estate",
-      "Consumer Defensive",
       "Energy",
-      "Utilities",
       "Healthcare",
       "Consumer Cyclical",
+      "Consumer Defensive",
+      "Utilities",
+      "Real Estate",
       "Communication Services"
     ],
     "stats": {
-      "sharpe": -0.79,
-      "sortino": -1.17,
-      "calmar": -2.45,
-      "max_drawdown": -24.6,
-      "volatility": 95.0,
-      "win_rate": 37.0,
-      "var": -8.4,
-      "best_day": 15.8,
-      "worst_day": -15.8
+      "sharpe": -0.71,
+      "sortino": -1.06,
+      "calmar": -2.35,
+      "max_drawdown": -23.4,
+      "volatility": 89.2,
+      "win_rate": 39.0,
+      "var": -7.9,
+      "best_day": 15.0,
+      "worst_day": -15.1
     }
   }
 }
