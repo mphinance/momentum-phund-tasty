@@ -4,11 +4,11 @@
     "name": "Hyperliquid Strategies Inc",
     "sector": "Finance",
     "price": 8.46,
-    "strike": 8.0,
-    "capital": 800.0,
-    "dte": 21,
-    "roc_weekly": 1.67,
-    "expiry": "2027-01-15"
+    "strike": 7.5,
+    "capital": 750.0,
+    "dte": 11,
+    "roc_weekly": 1.02,
+    "expiry": "2027-01-08"
   },
   {
     "symbol": "ASST",
@@ -17,8 +17,8 @@
     "price": 12.15,
     "strike": 11.0,
     "capital": 1100.0,
-    "dte": 14,
-    "roc_weekly": 2.16,
+    "dte": 11,
+    "roc_weekly": 2.49,
     "expiry": "2027-01-08"
   },
   {
@@ -28,8 +28,19 @@
     "price": 14.1,
     "strike": 13.0,
     "capital": 1300.0,
-    "dte": 21,
-    "roc_weekly": 1.28,
+    "dte": 18,
+    "roc_weekly": 1.5,
+    "expiry": "2027-01-15"
+  },
+  {
+    "symbol": "KVYO",
+    "name": "Klaviyo, Inc. Series A",
+    "sector": "Technology Services",
+    "price": 19.3,
+    "strike": 17.5,
+    "capital": 1750.0,
+    "dte": 18,
+    "roc_weekly": 1.22,
     "expiry": "2027-01-15"
   },
   {
@@ -39,8 +50,8 @@
     "price": 26.94,
     "strike": 24.0,
     "capital": 2400.0,
-    "dte": 21,
-    "roc_weekly": 2.78,
+    "dte": 18,
+    "roc_weekly": 3.24,
     "expiry": "2027-01-15"
   },
   {
@@ -50,19 +61,30 @@
     "price": 26.33,
     "strike": 24.0,
     "capital": 2400.0,
-    "dte": 21,
-    "roc_weekly": 2.81,
+    "dte": 18,
+    "roc_weekly": 4.21,
     "expiry": "2027-01-15"
   },
   {
-    "symbol": "BILL",
-    "name": "BILL Holdings, Inc.",
+    "symbol": "TEM",
+    "name": "Tempus AI, Inc.",
     "sector": "Technology Services",
-    "price": 61.71,
-    "strike": 55.0,
-    "capital": 5500.0,
-    "dte": 21,
-    "roc_weekly": 1.18,
+    "price": 66.57,
+    "strike": 60.0,
+    "capital": 6000.0,
+    "dte": 18,
+    "roc_weekly": 1.04,
+    "expiry": "2027-01-15"
+  },
+  {
+    "symbol": "EVRG",
+    "name": "Evergy, Inc.",
+    "sector": "Utilities",
+    "price": 84.62,
+    "strike": 75.0,
+    "capital": 7500.0,
+    "dte": 18,
+    "roc_weekly": 1.35,
     "expiry": "2027-01-15"
   },
   {
@@ -72,9 +94,31 @@
     "price": 82.63,
     "strike": 75.0,
     "capital": 7500.0,
-    "dte": 21,
-    "roc_weekly": 1.37,
+    "dte": 18,
+    "roc_weekly": 1.38,
     "expiry": "2027-01-15"
+  },
+  {
+    "symbol": "GRAL",
+    "name": "GRAIL, Inc.",
+    "sector": "Health Technology",
+    "price": 90.39,
+    "strike": 80.0,
+    "capital": 8000.0,
+    "dte": 18,
+    "roc_weekly": 1.09,
+    "expiry": "2027-01-15"
+  },
+  {
+    "symbol": "W",
+    "name": "Wayfair Inc.",
+    "sector": "Retail Trade",
+    "price": 96.82,
+    "strike": 87.0,
+    "capital": 8700.0,
+    "dte": 32,
+    "roc_weekly": 1.34,
+    "expiry": "2027-01-29"
   },
   {
     "symbol": "KOD",
@@ -83,8 +127,8 @@
     "price": 114.09,
     "strike": 105.0,
     "capital": 10500.0,
-    "dte": 21,
-    "roc_weekly": 1.02,
+    "dte": 18,
+    "roc_weekly": 1.15,
     "expiry": "2027-01-15"
   },
   {
@@ -94,8 +138,30 @@
     "price": 122.13,
     "strike": 110.0,
     "capital": 11000.0,
-    "dte": 21,
-    "roc_weekly": 1.29,
+    "dte": 18,
+    "roc_weekly": 1.7,
+    "expiry": "2027-01-15"
+  },
+  {
+    "symbol": "ENTG",
+    "name": "Entegris, Inc.",
+    "sector": "Producer Manufacturing",
+    "price": 143.93,
+    "strike": 130.0,
+    "capital": 13000.0,
+    "dte": 18,
+    "roc_weekly": 1.05,
+    "expiry": "2027-01-15"
+  },
+  {
+    "symbol": "KYMR",
+    "name": "Kymera Therapeutics, Inc.",
+    "sector": "Health Technology",
+    "price": 153.23,
+    "strike": 140.0,
+    "capital": 14000.0,
+    "dte": 18,
+    "roc_weekly": 1.17,
     "expiry": "2027-01-15"
   }
 ]
